@@ -97,3 +97,6 @@ npm run dev
 ```
 
 Open `http://localhost:5173` in your browser.
+
+### Repository
+- **GitHub:** https://github.com/HYVIKAS6/Multilingual-Agri-Intelligence
