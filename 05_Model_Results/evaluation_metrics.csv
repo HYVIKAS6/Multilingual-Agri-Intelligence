@@ -1,0 +1,5 @@
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted
+DummyClassifier,0.3298,0.0132,0.04,0.0198,0.1636
+MultinomialNB,0.5141,0.5219,0.1988,0.2353,0.4598
+LogisticRegression,0.4849,0.4111,0.559,0.4602,0.484
+LinearSVC,0.5579,0.4674,0.5226,0.4897,0.5582

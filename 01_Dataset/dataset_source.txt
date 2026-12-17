@@ -1,0 +1,11 @@
+Dataset: BhashaBench-Krishi
+Academic Project: BhashaBench-Krishi: A Data Science-Based Analysis of Multilingual Agricultural Knowledge in India
+Institution: Maharaja Institute of Technology Mysore
+Department: Computer Science and Engineering (Artificial Intelligence)
+Course: Data Science (M23BCA503), Semester V, Academic Year 2026-2027
+
+Official Dataset Source (AIKosh):
+https://aikosh.indiaai.gov.in/home/datasets/details/bhashabench_krishi.html
+
+Dataset Repository (Hugging Face):
+https://huggingface.co/datasets/bharatgenai/BhashaBench-Krishi

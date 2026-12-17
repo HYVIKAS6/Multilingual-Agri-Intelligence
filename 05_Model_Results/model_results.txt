@@ -1,0 +1,52 @@
+BhashaBench-Krishi Model Evaluation Results
+==================================================
+
+             Model  Accuracy  Precision_Macro  Recall_Macro  F1_Macro  F1_Weighted
+   DummyClassifier    0.3298           0.0132        0.0400    0.0198       0.1636
+     MultinomialNB    0.5141           0.5219        0.1988    0.2353       0.4598
+LogisticRegression    0.4849           0.4111        0.5590    0.4602       0.4840
+         LinearSVC    0.5579           0.4674        0.5226    0.4897       0.5582
+
+Language-Wise Performance:
+Language              Model  Accuracy  F1_Macro  F1_Weighted
+      en    DummyClassifier    0.2967    0.0183       0.1357
+      en      MultinomialNB    0.4964    0.2434       0.4418
+      en LogisticRegression    0.4674    0.4581       0.4515
+      en          LinearSVC    0.5385    0.4870       0.5354
+      hi    DummyClassifier    0.4778    0.0340       0.3090
+      hi      MultinomialNB    0.5933    0.1183       0.5116
+      hi LogisticRegression    0.5631    0.2859       0.5763
+      hi          LinearSVC    0.6448    0.3486       0.6458
+
+Classification Report (LinearSVC):
+                                         precision    recall  f1-score   support
+
+Agri-Environmental & Allied Disciplines       0.12      0.11      0.12        35
+             Agricultural Biotechnology       0.38      0.55      0.45       104
+  Agricultural Chemistry & Biochemistry       0.46      0.54      0.50        56
+        Agricultural Economics & Policy       0.53      0.59      0.56       126
+  Agricultural Engineering & Technology       0.36      0.46      0.40        48
+       Agricultural Extension Education       0.53      0.63      0.58       155
+              Agricultural Microbiology       0.52      0.68      0.59        22
+              Agriculture Communication       0.31      0.33      0.32        51
+     Agriculture Information Technology       0.46      0.55      0.50        38
+                               Agronomy       0.71      0.53      0.61      1016
+                        Animal Sciences       0.68      0.83      0.75        30
+                          Crop Sciences       0.27      0.21      0.24       109
+                Dairy & Poultry Science       0.59      0.59      0.59        17
+                             Entomology       0.43      0.47      0.45       140
+              Fisheries and Aquaculture       0.62      0.83      0.71         6
+          General Knowledge & Reasoning       0.46      0.47      0.46       132
+            Genetics and Plant Breeding       0.39      0.44      0.41        78
+                           Horticulture       0.68      0.74      0.71       414
+            Natural Resource Management       0.09      0.08      0.08        39
+                             Nematology       0.57      0.70      0.63        37
+                        Plant Pathology       0.41      0.64      0.50        80
+            Plant Sciences & Physiology       0.33      0.35      0.34        26
+            Seed Science and Technology       0.53      0.51      0.52        41
+                           Soil Science       0.62      0.74      0.68       271
+                    Veterinary Sciences       0.62      0.50      0.56        10
+
+                               accuracy                           0.56      3081
+                              macro avg       0.47      0.52      0.49      3081
+                           weighted avg       0.57      0.56      0.56      3081

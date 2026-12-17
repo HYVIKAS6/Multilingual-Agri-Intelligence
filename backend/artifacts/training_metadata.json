@@ -1,0 +1,27 @@
+{
+  "total_records": 15405,
+  "train_records": 12324,
+  "test_records": 3081,
+  "question_overlap": 0,
+  "num_domains": 25,
+  "vectorizer_fit_time_s": 2.7621,
+  "feature_count": 40000,
+  "timings": {
+    "DummyClassifier": {
+      "train_time_s": 0.0048,
+      "test_infer_time_s": 0.0011
+    },
+    "MultinomialNB": {
+      "train_time_s": 0.1395,
+      "test_infer_time_s": 0.0153
+    },
+    "LogisticRegression": {
+      "train_time_s": 12.4109,
+      "test_infer_time_s": 0.0112
+    },
+    "LinearSVC": {
+      "train_time_s": 3.0727,
+      "test_infer_time_s": 0.013
+    }
+  }
+}
