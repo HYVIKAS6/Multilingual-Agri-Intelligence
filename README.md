@@ -9,6 +9,9 @@
 
 ---
 
+## Live Demo
+- **KrishiLens AI Web App:** [https://hyvikas6.github.io/Multilingual-Agri-Intelligence/](https://hyvikas6.github.io/Multilingual-Agri-Intelligence/)
+
 ## 1. Problem Statement & Objectives
 Agricultural advisory and examination systems in India require balanced multilingual knowledge bases. This project analyzes the **BhashaBench-Krishi** dataset across English and Hindi to uncover language coverage gaps, difficulty/format disparities, and statistical associations, and builds classical Machine Learning classifiers to predict `subject_domain` from question text.
 
